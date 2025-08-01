@@ -1,0 +1,88 @@
+body {
+  background: url("../images/background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #0a1634;
+  padding: 12px 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.syllabus-container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #1e1e1e;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.syllabus-container h1 {
+  color: #1e90ff;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.syllabus-container h2 {
+  color: #1e90ff;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.syllabus-container p {
+  color: #e6f2ff;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.syllabus-container ul {
+  margin-left: 20px;
+  margin-bottom: 30px;
+}
+
+.syllabus-container li {
+  color: #e6f2ff;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .syllabus-container {
+    margin: 30px 20px;
+    padding: 20px;
+  }
+
+  .syllabus-container h1 {
+    font-size: 2rem;
+  }
+
+  .syllabus-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+}

@@ -1,0 +1,44 @@
+body {
+ background: url('IMG_20250722_083005_352.jpg') no-repeat center center fixed;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #0a1634;
+  padding: 12px 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.syllabus-container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #1e1e1e;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.syllabus-container h1,
+.syllabus-container h2 {
+  color: #1e90ff;
+}
+
+.syllabus-container ul {
+  margin-left: 20px;
+  margin-bottom: 30px;
+}

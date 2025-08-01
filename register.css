@@ -1,0 +1,57 @@
+body {
+   background: url('IMG_20250722_083005_352.jpg') no-repeat center center fixed;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background-color: #0a1634;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.register-container {
+  max-width: 600px;
+  background-color: #1e1e1e;
+  padding: 60px;
+  margin: 100px auto;
+  border-radius: 39px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.4);
+}
+
+.register-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2e2e2e;
+  color: white;
+}
+
+.form-group input::placeholder {
+  color: #aaa;
+}

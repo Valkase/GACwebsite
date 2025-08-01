@@ -1,0 +1,101 @@
+body {
+  background: url("../images/background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background-color: #0a1634;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.register-container {
+  max-width: 600px;
+  background-color: #1e1e1e;
+  padding: 60px;
+  margin: 100px auto;
+  border-radius: 39px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+.register-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #3d86bb;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #a8cfe8;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2e2e2e;
+  color: white;
+  font-size: 16px;
+}
+
+.form-group input::placeholder {
+  color: #aaa;
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+button {
+  background-color: #3f77ae;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #1c7ed6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .register-container {
+    margin: 50px 20px;
+    padding: 40px 30px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+}

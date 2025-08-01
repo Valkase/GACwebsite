@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Astronomy Competition</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <img src="images/logo.jpg" width="80" height="80" alt="Logo" />
+            <a href="#" class="logo">Global Astronomy Competition</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#stages">Stages</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="syllabus.html">Syllabus</a></li>
+            <li><a href="login.html" class="login-btn">Login</a></li>
+            <li><a href="register.html" class="register-btn">Register</a></li>
+        </ul>
+    </nav>
+
+    <section class="header" id="home">
+        <div class="header-content">
+            <h1>Welcome to the Global Astronomy Competition</h1>
+            <img src="images/logo.jpg" width="150" height="150" alt="GAC Logo" />
+            <p>Join us in exploring the wonders of the universe</p>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h2>About G.A.C</h2>
+            <p>We are excited to announce the launch of Global Astronomy Competition, a month-long educational event designed to spark interest and deepen knowledge in astronomy through multiple engaging phases. The competition will be divided into several stages, where participants can earn points based on their contributions and performance.</p>
+            
+            <h3>Eligibility and Participation</h3>
+            <p>This competition is open to all students who are passionate about astronomy, regardless of their level of experience. Whether you're just beginning your journey into the cosmos or already have a solid background in astronomy, you're welcome to join!</p>
+            
+            <p><strong>Participants should be:</strong></p>
+            <ul>
+                <li>Enthusiastic about learning and exploring space-related topics</li>
+                <li>Willing to engage in the different activities and challenges throughout the month</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="stages" class="stages-section">
+        <div class="container">
+            <h2>Competition Stages</h2>
+            <div class="stages-grid">
+                <div class="stage-card" onclick="openModal('stage1')">
+                    <h3>Stage 1</h3>
+                    <p>Scientific Writing Challenge</p>
+                    <span class="points">30 Points</span>
+                </div>
+                <div class="stage-card" onclick="openModal('stage2')">
+                    <h3>Stage 2</h3>
+                    <p>Educational Video</p>
+                    <span class="points">10 Points</span>
+                </div>
+                <div class="stage-card" onclick="openModal('stage3')">
+                    <h3>Stage 3</h3>
+                    <p>Interactive Game</p>
+                    <span class="points">10 Points</span>
+                </div>
+                <div class="stage-card" onclick="openModal('stage4')">
+                    <h3>Stage 4</h3>
+                    <p>Long-Form Questions</p>
+                    <span class="points">15 Points</span>
+                </div>
+                <div class="stage-card" onclick="openModal('stage5')">
+                    <h3>Stage 5</h3>
+                    <p>MCQ Exam</p>
+                    <span class="points">30 Points</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="awards-section">
+        <div class="container">
+            <h2>Awards & Prizes 🏆</h2>
+            <div class="awards-grid">
+                <div class="award-card">
+                    <h3>🎓 Participation Certificates</h3>
+                    <p>All participants will receive official certificates recognizing their participation in the competition.</p>
+                </div>
+                <div class="award-card">
+                    <h3>🏅 Top Awards</h3>
+                    <ul>
+                        <li>🥇 <strong>Gold Medal</strong> – awarded to 1st place</li>
+                        <li>🥈 <strong>Silver Medal</strong> – awarded to 2nd place</li>
+                        <li>🥉 <strong>Bronze Medal</strong> – awarded to 3rd place</li>
+                    </ul>
+                </div>
+                <div class="award-card">
+                    <h3>🌟 Special Recognition</h3>
+                    <ul>
+                        <li>🏅 <strong>Certificate of Achievement</strong> – for high-scoring participants</li>
+                        <li>📝 <strong>Certificate of Excellence</strong> – for the best article submitted</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or need assistance, please contact us:</p>
+            <p><strong>Email:</strong> support@gac-competition.com</p>
+            <p><strong>WhatsApp Groups:</strong></p>
+            <div class="whatsapp-links">
+                <a href="#" class="whatsapp-btn">Arabic Group</a>
+                <a href="#" class="whatsapp-btn">English Group</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage Modals -->
+    <div id="stage1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stage1')">&times;</span>
+            <h2>Stage 1: Scientific Writing Challenge</h2>
+            <p><strong>Topic:</strong> Any astronomy topic of your choice</p>
+            <p><strong>Task:</strong> Write a short article (300-500 words) about your chosen astronomy topic</p>
+            <p><strong>Start Date:</strong> August 1, 2025</p>
+            <p><strong>Deadline:</strong> August 30, 2025</p>
+            <p><strong>Points:</strong> Up to 30 points</p>
+        </div>
+    </div>
+
+    <div id="stage2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stage2')">&times;</span>
+            <h2>Stage 2: Educational Video</h2>
+            <p><strong>Topic:</strong> Any astronomy topic of your choice</p>
+            <p><strong>Task:</strong> Create educational content through video or session</p>
+            <p><strong>Start Date:</strong> August 5, 2025</p>
+            <p><strong>Deadline:</strong> August 30, 2025</p>
+            <p><strong>Points:</strong> Up to 10 points</p>
+        </div>
+    </div>
+
+    <div id="stage3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stage3')">&times;</span>
+            <h2>Stage 3: Interactive Game</h2>
+            <p><strong>Topic:</strong> Solar System</p>
+            <p><strong>Task:</strong> Complete interactive solar system knowledge game</p>
+            <p><strong>Start Date:</strong> August 10, 2025</p>
+            <p><strong>Deadline:</strong> August 30, 2025</p>
+            <p><strong>Points:</strong> Up to 10 points</p>
+        </div>
+    </div>
+
+    <div id="stage4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stage4')">&times;</span>
+            <h2>Stage 4: Long-Form Questions</h2>
+            <p><strong>Topics:</strong> Moon Phases, Solar System, Observational Astronomy</p>
+            <p><strong>Task:</strong> Answer detailed scientific questions</p>
+            <p><strong>Start Date:</strong> August 16, 2025</p>
+            <p><strong>Deadline:</strong> August 30, 2025</p>
+            <p><strong>Points:</strong> Up to 15 points</p>
+        </div>
+    </div>
+
+    <div id="stage5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stage5')">&times;</span>
+            <h2>Stage 5: MCQ Exam</h2>
+            <p><strong>Topics:</strong> All syllabus topics</p>
+            <p><strong>Task:</strong> Complete 30-question multiple choice exam</p>
+            <p><strong>Start Date:</strong> August 24, 2025</p>
+            <p><strong>Deadline:</strong> August 30, 2025</p>
+            <p><strong>Points:</strong> Up to 30 points</p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

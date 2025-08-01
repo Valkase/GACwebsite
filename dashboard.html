@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - GAC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <img src="images/logo.jpg" width="80" height="80" alt="Logo" />
+            <a href="#" class="logo">GAC Dashboard</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="welcome-section">
+            <h1>Welcome, <span id="userName">User</span>!</h1>
+            <p>Track your progress and submit your work for each stage</p>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-card">
+                <h3>Total Points</h3>
+                <div class="stat-number" id="totalPoints">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Completed Stages</h3>
+                <div class="stat-number" id="completedStages">0/5</div>
+            </div>
+            <div class="stat-card">
+                <h3>Deadline</h3>
+                <div class="stat-number">Aug 30</div>
+            </div>
+        </div>
+
+        <div class="submissions-section">
+            <h2>Stage Submissions</h2>
+            
+            <div class="submission-card">
+                <div class="submission-header">
+                    <h3>Stage 1: Scientific Writing Challenge</h3>
+                    <span class="points">30 Points</span>
+                </div>
+                <p>Write a short article (300-500 words) about any astronomy topic</p>
+                <form class="submission-form" onsubmit="submitStage(event, 1)">
+                    <input type="url" name="driveLink" placeholder="Google Drive Link" required>
+                    <button type="submit">Submit</button>
+                </form>
+                <div class="submission-status" id="status-1"></div>
+            </div>
+
+            <div class="submission-card">
+                <div class="submission-header">
+                    <h3>Stage 2: Educational Video</h3>
+                    <span class="points">10 Points</span>
+                </div>
+                <p>Create awareness through educational content</p>
+                <form class="submission-form" onsubmit="submitStage(event, 2)">
+                    <input type="url" name="driveLink" placeholder="Google Drive Link" required>
+                    <button type="submit">Submit</button>
+                </form>
+                <div class="submission-status" id="status-2"></div>
+            </div>
+
+            <div class="submission-card">
+                <div class="submission-header">
+                    <h3>Stage 3: Interactive Game</h3>
+                    <span class="points">10 Points</span>
+                </div>
+                <p>Complete the solar system knowledge game</p>
+                <button onclick="alert('Game feature coming soon!')">Start Game</button>
+                <div class="submission-status" id="status-3"></div>
+            </div>
+
+            <div class="submission-card">
+                <div class="submission-header">
+                    <h3>Stage 4: Long-Form Questions</h3>
+                    <span class="points">15 Points</span>
+                </div>
+                <p>Answer detailed scientific questions</p>
+                <form class="submission-form" onsubmit="submitStage(event, 4)">
+                    <input type="url" name="driveLink" placeholder="Google Drive Link" required>
+                    <button type="submit">Submit</button>
+                </form>
+                <div class="submission-status" id="status-4"></div>
+            </div>
+
+            <div class="submission-card">
+                <div class="submission-header">
+                    <h3>Stage 5: MCQ Exam</h3>
+                    <span class="points">30 Points</span>
+                </div>
+                <p>Final comprehensive examination</p>
+                <button onclick="alert('Exam feature coming soon!')">Start Exam</button>
+                <div class="submission-status" id="status-5"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
